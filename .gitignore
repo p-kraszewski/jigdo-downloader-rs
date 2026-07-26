@@ -1,3 +1,4 @@
 /target
 *.jigdo
 *.jigdo.unpacked
+*.template
